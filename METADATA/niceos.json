@@ -1,0 +1,118 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:perl-http-cookiejar:perl-http-cookiejar:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "coreutils",
+      "findutils",
+      "make",
+      "perl",
+      "perl(Carp)",
+      "perl(ExtUtils::MakeMaker) >= 6.17",
+      "perl(File::Spec)",
+      "perl(HTTP::Date)",
+      "perl(HTTP::Request)",
+      "perl(HTTP::Response)",
+      "perl(Mozilla::PublicSuffix)",
+      "perl(Test::Deep)",
+      "perl(Test::More) >= 0.96",
+      "perl(Test::Requires)",
+      "perl(Time::Local)",
+      "perl(URI)",
+      "perl(lib)",
+      "perl(parent)",
+      "perl(strict)",
+      "perl(warnings)"
+    ],
+    "Requires": [
+      "perl(HTTP::Date)",
+      "perl(URI)"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/perl-HTTP-CookieJar@0.014-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "a8c03da6c31c725b8f244cdd37848d0670e518b56d8eee64a61762c985080f8d",
+  "metadata_format": 2,
+  "package_dir": "perl-HTTP-CookieJar",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/perl-HTTP-CookieJar.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "HTTP-CookieJar-0.014.tar.gz",
+        "gost12": "143755acf751d321c52e0352f0d1396143dc57f618afb68820d89a6b7b6c00b2",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "HTTP-CookieJar-0.014.tar.gz",
+        "remote_url": "https://cpan.metacpan.org/modules/by-module/HTTP/HTTP-CookieJar-0.014.tar.gz",
+        "sha256": "7094ea5c91f536d263b85e83ab4e9a963e11c4408ce08ecae553fa9c0cc47e73",
+        "size": 29036,
+        "token": "https://cpan.metacpan.org/modules/by-module/HTTP/HTTP-CookieJar-0.014.tar.gz",
+        "wanted": "HTTP-CookieJar-0.014.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "0.014-1",
+    "gost12": "0732fd6a0acdd631bec4e084371beed317c265305a2f387c09e82f8c87009362",
+    "license": "Apache-2.0",
+    "name_tag": "perl-HTTP-CookieJar",
+    "preprocessed_sha256": "3a9951b0ab2a2fb4ab680dd14202affe2454697312cc818a097af0e8e2643c14",
+    "release": "1",
+    "sha256": "6701e62cac249d6b8c569f0c61574d88c67b1227dc80ed2c2f6eb195b662de9d",
+    "summary": "Minimalist HTTP user agent cookie jar",
+    "url": "https://metacpan.org/release/HTTP-CookieJar",
+    "version": "0.014"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "cpan.metacpan.org",
+      "metacpan.org"
+    ]
+  }
+}

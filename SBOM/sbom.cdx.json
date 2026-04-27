@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/release/HTTP-CookieJar"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache-2.0"
+          }
+        }
+      ],
+      "name": "perl-HTTP-CookieJar",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-HTTP-CookieJar"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.014-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "6701e62cac249d6b8c569f0c61574d88c67b1227dc80ed2c2f6eb195b662de9d"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "a8c03da6c31c725b8f244cdd37848d0670e518b56d8eee64a61762c985080f8d"
+        }
+      ],
+      "purl": "pkg:rpm/perl-HTTP-CookieJar@0.014-1",
+      "type": "library",
+      "version": "0.014-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "7094ea5c91f536d263b85e83ab4e9a963e11c4408ce08ecae553fa9c0cc47e73"
+        }
+      ],
+      "name": "HTTP-CookieJar-0.014.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://cpan.metacpan.org/modules/by-module/HTTP/HTTP-CookieJar-0.014.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "HTTP-CookieJar-0.014.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/release/HTTP-CookieJar"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache-2.0"
+          }
+        }
+      ],
+      "name": "perl-HTTP-CookieJar",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-HTTP-CookieJar"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.014-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "6701e62cac249d6b8c569f0c61574d88c67b1227dc80ed2c2f6eb195b662de9d"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "a8c03da6c31c725b8f244cdd37848d0670e518b56d8eee64a61762c985080f8d"
+        }
+      ],
+      "purl": "pkg:rpm/perl-HTTP-CookieJar@0.014-1",
+      "type": "library",
+      "version": "0.014-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

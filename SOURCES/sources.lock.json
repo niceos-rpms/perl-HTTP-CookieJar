@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "HTTP-CookieJar-0.014.tar.gz",
+      "gost12": "143755acf751d321c52e0352f0d1396143dc57f618afb68820d89a6b7b6c00b2",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "HTTP-CookieJar-0.014.tar.gz",
+      "remote_url": "https://cpan.metacpan.org/modules/by-module/HTTP/HTTP-CookieJar-0.014.tar.gz",
+      "sha256": "7094ea5c91f536d263b85e83ab4e9a963e11c4408ce08ecae553fa9c0cc47e73",
+      "size": 29036,
+      "token": "https://cpan.metacpan.org/modules/by-module/HTTP/HTTP-CookieJar-0.014.tar.gz",
+      "wanted": "HTTP-CookieJar-0.014.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "perl-HTTP-CookieJar",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "0.014-1",
+    "name": "perl-HTTP-CookieJar",
+    "release": "1",
+    "version": "0.014"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "perl-HTTP-CookieJar.spec",
+    "gost12": "0732fd6a0acdd631bec4e084371beed317c265305a2f387c09e82f8c87009362",
+    "preprocessed_sha256": "3a9951b0ab2a2fb4ab680dd14202affe2454697312cc818a097af0e8e2643c14",
+    "sha256": "6701e62cac249d6b8c569f0c61574d88c67b1227dc80ed2c2f6eb195b662de9d"
+  }
+}
